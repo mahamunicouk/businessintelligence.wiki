@@ -15,12 +15,9 @@ Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc
 
 ## Oracle Business Intelligence Applications 11.1.1.x**
 
-* Data Sheet: Business Intelligence in Oracle Fusion Applications (PDF)
-http://www.oracle.com/us/solutions/ent-performance-bi/business-intelligence/bi-in-fusion-applications-1657352.pdf
-* Oracle Fusion Middleware Supported System Configurations
-http://www.oracle.com/technetwork/middleware/ias/downloads/fusion-certification-100350.html
-* System Requirements and Supported Platforms for Oracle Business Intelligence Applications Release 11.1.1.9.
-http://www.oracle.com/technetwork/middleware/bi/biapps-11-1-1-9-1-2488369.xls
+* Data Sheet: Business Intelligence in Oracle Fusion Applications (PDF) http://www.oracle.com/us/solutions/ent-performance-bi/business-intelligence/bi-in-fusion-applications-1657352.pdf
+* Oracle Fusion Middleware Supported System Configurations http://www.oracle.com/technetwork/middleware/ias/downloads/fusion-certification-100350.html
+* System Requirements and Supported Platforms for Oracle Business Intelligence Applications Release 11.1.1.9. http://www.oracle.com/technetwork/middleware/bi/biapps-11-1-1-9-1-2488369.xls
 * Applications http://docs.oracle.com/en/applications/
 * Oracle Business Intelligence Applications http://www.oracle.com/technetwork/middleware/bi-foundation/documentation/bi-apps-098545.html
 * Oracle Business Intelligence Applications - select release http://docs.oracle.com/en/applications/biapps.html
