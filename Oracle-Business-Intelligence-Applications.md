@@ -3,19 +3,25 @@ Oracle Business Intelligence Applications OBIA
 Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc ID 1915101.1)
 
 **7.9.6.x**
-Doc ID 1426983.1 Product Guides For OBIApps 7.9.6.x
-Doc ID 1318707.1 Oracle Business Intelligence Applications (OBIA) Product Information Center (PIC)
-Doc ID 1518541.1 Oracle Business Analytics Warehouse Data Model Reference Version 7.9.6.4 - 
-Doc ID 1527475.1 Oracle Business Intelligence Applications ETL Data Lineage Guide Release 7.9.6.4
-Doc ID 1269240.1 Oracle Business Intelligence Applications Implementing Human Resources Analytics with Universal Adaptors - Implementing HR Analytics - Universal Adaptors.pdf
-Doc ID 1326742.1 Oracle Business Intelligence Applications Implementing Human Resources Analytics with PeopleSoft? Adaptors - Implementing HR Analytics - PeopleSoft? Adaptors.pdf
-Doc ID 870314.1 Oracle Business Intelligence Applications Version 7.9.6.x Performance Recommendations
-Doc ID 1323646.1 Oracle BI EE 11g Architectural Deployment: Capacity Planning
+* Doc ID 1426983.1 Product Guides For OBIApps 7.9.6.x
+* Doc ID 1318707.1 Oracle Business Intelligence Applications (OBIA) Product Information Center (PIC)
+* Doc ID 1518541.1 Oracle Business Analytics Warehouse Data Model Reference Version 7.9.6.4 - 
+* Doc ID 1527475.1 Oracle Business Intelligence Applications ETL Data Lineage Guide Release 7.9.6.4
+* Doc ID 1269240.1 Oracle Business Intelligence Applications Implementing Human Resources Analytics with Universal Adaptors - Implementing HR Analytics - Universal Adaptors.pdf
+* Doc ID 1326742.1 Oracle Business Intelligence Applications Implementing Human Resources Analytics with PeopleSoft? Adaptors - Implementing HR Analytics - PeopleSoft? Adaptors.pdf
+* Doc ID 870314.1 Oracle Business Intelligence Applications Version 7.9.6.x Performance Recommendations
+* Doc ID 1323646.1 Oracle BI EE 11g Architectural Deployment: Capacity Planning
 
 **11.1.1.x**
 
 Data Sheet: Business Intelligence in Oracle Fusion Applications (PDF)
 http://www.oracle.com/us/solutions/ent-performance-bi/business-intelligence/bi-in-fusion-applications-1657352.pdf
+
+Oracle Fusion Middleware Supported System Configurations
+http://www.oracle.com/technetwork/middleware/ias/downloads/fusion-certification-100350.html
+
+System Requirements and Supported Platforms for Oracle Business Intelligence Applications Release 11.1.1.9.
+http://www.oracle.com/technetwork/middleware/bi/biapps-11-1-1-9-1-2488369.xls
 
 Documentation
 
@@ -52,6 +58,7 @@ Oracle Fusion Transactional Business Intelligence User's Guide
 http://docs.oracle.com/cd/E36909_01/fusionapps.1111/e38447/frameset.htm?ch03.htm#fe_SAs_ch3_fin_table
 
 Download
+
 Oracle Business Intelligence Applications, v. 11.1.1.9.1
 http://www.oracle.com/technetwork/middleware/bi-enterprise-edition/downloads/bus-intelligence-applications-1942275.html
 
