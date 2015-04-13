@@ -5,6 +5,7 @@ Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc
 **7.9.6.x**
 
 **11.1.1.x**
+
 Data Sheet: Business Intelligence in Oracle Fusion Applications (PDF)
 http://www.oracle.com/us/solutions/ent-performance-bi/business-intelligence/bi-in-fusion-applications-1657352.pdf
 
