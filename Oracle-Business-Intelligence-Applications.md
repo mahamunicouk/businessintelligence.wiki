@@ -1,8 +1,9 @@
-Oracle Business Intelligence Applications OBIA
+# Oracle Business Intelligence Applications OBIA
 
 Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc ID 1915101.1)
 
-**7.9.6.x**
+## Oracle Business Intelligence Applications 7.9.6.x
+
 * Doc ID 1426983.1 Product Guides For OBIApps 7.9.6.x
 * Doc ID 1318707.1 Oracle Business Intelligence Applications (OBIA) Product Information Center (PIC)
 * Doc ID 1518541.1 Oracle Business Analytics Warehouse Data Model Reference Version 7.9.6.4 - 
@@ -12,7 +13,7 @@ Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc
 * Doc ID 870314.1 Oracle Business Intelligence Applications Version 7.9.6.x Performance Recommendations
 * Doc ID 1323646.1 Oracle BI EE 11g Architectural Deployment: Capacity Planning
 
-**11.1.1.x**
+## Oracle Business Intelligence Applications 11.1.1.x**
 
 Data Sheet: Business Intelligence in Oracle Fusion Applications (PDF)
 http://www.oracle.com/us/solutions/ent-performance-bi/business-intelligence/bi-in-fusion-applications-1657352.pdf
