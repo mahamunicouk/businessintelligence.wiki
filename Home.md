@@ -1,3 +1,3 @@
 Welcome to the businessintelligence wiki!
-
-[Business Analytics](Business Analytics)
+* [Business Process](Business Process)
+* [Business Analytics](Business Analytics)
