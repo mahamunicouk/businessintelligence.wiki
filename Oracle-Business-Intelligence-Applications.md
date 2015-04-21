@@ -13,7 +13,7 @@ Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc
 * Doc ID 870314.1 Oracle Business Intelligence Applications Version 7.9.6.x Performance Recommendations
 * Doc ID 1323646.1 Oracle BI EE 11g Architectural Deployment: Capacity Planning
 
-## Oracle Business Intelligence Applications 11.1.1.x**
+## Oracle Business Intelligence Applications 11.1.1.x
 
 * Data Sheet: Business Intelligence in Oracle Fusion Applications (PDF) http://www.oracle.com/us/solutions/ent-performance-bi/business-intelligence/bi-in-fusion-applications-1657352.pdf
 * Oracle Fusion Middleware Supported System Configurations http://www.oracle.com/technetwork/middleware/ias/downloads/fusion-certification-100350.html
@@ -32,3 +32,4 @@ http://www.oracle.com/technetwork/middleware/bi-enterprise-edition/downloads/bus
 * Information Center: Fusion Applications BI & Reporting - Oracle Business Intelligence Applications (OBIA)(Doc ID 1617560.2)
 * Information Center: Oracle Fusion Application BI Technology Stack (Doc ID 1519893.2)
 * Oracle Business Intelligence Applications 11.1.1.7.1 Product Guides (Doc ID 1597545.1)
+* Oracle Business Intelligence Applications Version 11g Performance Recommendations (Doc ID 1963225.1)
