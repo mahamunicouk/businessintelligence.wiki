@@ -29,3 +29,4 @@ http://www.oracle.com/technetwork/middleware/bi-enterprise-edition/downloads/bus
 * OBIA 11g: Oracle Business Analytics Warehouse Data Model Reference Version 11.1.1.6.2 (Doc ID 1467046.1)
 * BI Applications 11.1.1.8.1 Metrics Reference Guides (Doc ID 1674187.1)
 * OBIA 11g Where Can I Find the Oracle Business Intelligence Applications 11.1.1.9.1 - Data Model Reference Guide? (Doc ID 1990064.1)
+* OBIA 11g: Where Can I find the Data Lineage Documentation for OBIA 11.1.1.9.1 All Modules? (Doc ID 1988357.1)
