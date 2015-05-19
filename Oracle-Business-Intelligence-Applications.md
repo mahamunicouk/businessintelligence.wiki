@@ -26,3 +26,5 @@ http://www.oracle.com/technetwork/middleware/bi-enterprise-edition/downloads/bus
 * Information Center: Oracle Fusion Application BI Technology Stack (Doc ID 1519893.2)
 * Oracle Business Intelligence Applications 11.1.1.7.1 Product Guides (Doc ID 1597545.1)
 * Oracle Business Intelligence Applications Version 11g Performance Recommendations (Doc ID 1963225.1)
+* OBIA 11g: Oracle Business Analytics Warehouse Data Model Reference Version 11.1.1.6.2 (Doc ID 1467046.1)
+* BI Applications 11.1.1.8.1 Metrics Reference Guides (Doc ID 1674187.1)
