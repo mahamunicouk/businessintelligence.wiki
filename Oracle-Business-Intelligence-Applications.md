@@ -1,7 +1,8 @@
 # Oracle Business Intelligence Applications OBIA
 
 previous versions
-[OBIA 7.9.x](Oracle Business Intelligence Applications with Informatica)
+[Oracle Business Intelligence Applications with Informatica](OBIA 7.9.x)
+
 Supported Upgrade Paths for Oracle Business Intelligence Applications (OBIA)(Doc ID 1915101.1)
 
 
